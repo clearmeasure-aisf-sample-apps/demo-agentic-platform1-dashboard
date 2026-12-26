@@ -197,3 +197,7 @@ pwsh -NoProfile -File build.ps1
 
 To look at the page with the tests' data: `node tools/shot.js src test/fixtures out/wall.png`. To look at a deployed
 environment as a browser shows it: `node tools/shot-live.js <address> out/live.png`.
+
+## Commit authorship
+
+Copyright law requires a human author, so commit authorship records the person who made the commit. Install the hooks with `pre-commit install`.
